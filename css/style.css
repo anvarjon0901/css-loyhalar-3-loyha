@@ -1,0 +1,53 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	text-decoration: none;
+	list-style: none;
+}
+
+body {
+	background-color: antiquewhite;
+}
+
+.navbar {
+	position: absolute;
+	top: 300px;
+	left: 500px;
+	width: 600px;
+	height: 60px;
+	background-color: wheat;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.72);
+	border-radius: 15px;
+}
+
+.navbar ul {
+	display: flex;
+	justify-content: space-between;
+}
+
+.navbar ul li {
+	width: 20%;
+	height: 60px;
+	padding: 12px;
+	border: 1px solid rgba(255, 255, 255, 0.445);
+	background-color: rgba(255, 255, 255, 0.444);
+	border-radius: 10px;
+}
+
+.navbar ul li:hover {
+	background-color: rgba(176, 97, 249, 0.378);
+}
+
+.navbar ul li:active {
+	background-color: blueviolet;
+	color: white;
+}
+
+.navbar ul li a {
+	font-size: 25px;
+}
+
+.navbar ul li a :hover {
+	color: white;
+}
